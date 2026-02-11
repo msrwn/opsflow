@@ -5,6 +5,11 @@ A lightweight internal tool for capturing operational requests and triaging them
 - **[Project Description](docs/PRD.md)** - Detailed product requirements and feature specifications
 - **[Tech Stack](docs/TECH.md)** - Architecture overview and technology choices
 
+## Demo
+
+[Watch the demo video](https://github.com/user-attachments/assets/aa4edef7-e7fd-40e5-a75f-968de0f846f6
+)
+
 ## Quick Start
 
 ### Prerequisites
