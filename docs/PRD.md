@@ -152,34 +152,4 @@ OpsFlow is a lightweight internal tool for capturing operational requests and tr
 **Acceptance Criteria**
 - Filtering/search works correctly and is consistent with API query params
 
-## 8) Two Enhancements (include exactly 2)
-### X1 — CSV Export (filtered view)
-- Button “Export CSV”
-- Exports the currently filtered and searched result set
-- Filename: `opsflow_requests_YYYY-MM-DD.csv`
-
-**Acceptance Criteria**
-- CSV contains headers and visible columns
-- Respects filters/search
-
-### X2 — Overdue Highlighting (simple SLA)
-Rules:
-- Urgent + not Done + createdAt older than 24h ⇒ Overdue badge + row highlight
-- High + Blocked + updatedAt older than 48h ⇒ Stale Blocked badge + row highlight
-
-**Acceptance Criteria**
-- Badges appear consistently and recalc on refresh
-
-## 9) Quality Requirements
-- Clear error handling (API errors surface in UI)
-- Consistent success/error toasts
-- No hardcoded environment URLs in production Docker mode
-- Manual test checklist included in README
-
-## 10) Demo Script (90 seconds)
-1. Create a request (show validation)
-2. See it appear in dashboard
-3. Filter and search
-4. Update status inline to Blocked → Done
-5. Export CSV and/or show Overdue highlight
 
