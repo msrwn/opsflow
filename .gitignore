@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.db-journal
+apps/api/dev.db
+apps/api/prisma/dev.db
+
+# Build outputs
+dist/
+build/
+apps/api/dist/
+apps/web/dist/
+apps/web/dist-ssr/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+.cache/
+
+# Git
+.git/

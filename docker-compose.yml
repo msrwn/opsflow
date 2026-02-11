@@ -1,0 +1,27 @@
+services:
+  api:
+    build:
+      context: ./apps/api
+    container_name: opsflow-api
+    environment:
+      - NODE_ENV=production
+      - PORT=8000
+      - DATABASE_URL=file:/app/prisma/dev.db
+    ports:
+      - "8000:8000"
+    volumes:
+      - db-data:/app/prisma
+
+  web:
+    build:
+      context: ./apps/web
+    container_name: opsflow-web
+    environment:
+      - NODE_ENV=production
+    depends_on:
+      - api
+    ports:
+      - "5173:4173"
+
+volumes:
+  db-data:
